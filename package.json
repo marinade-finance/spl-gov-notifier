@@ -34,7 +34,7 @@
     "@marinade.finance/web3js-1x": "4.2.6",
     "@realms-today/spl-governance": "0.3.33",
     "@solana/web3.js": "1.98.4",
-    "axios": "^1.21.0",
+    "axios": "^1.22.0",
     "bn.js": "5.2.5",
     "bs58": "6.0.0",
     "commander": "14.0.3",
